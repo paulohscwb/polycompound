@@ -76,7 +76,6 @@ function urlHandler(value) {
  <br>O pequeno snubaedro é um composto de seis poliedros com liberdade rotacional. Os exemplos neste trabalho mostram rotações com ângulos de 30&ordm;.
  <br>
 <hr>
-<p class="topop"><a href="#p1" class="topo">voltar ao topo</a></p>
 <h4>9. Tetraedro de hélice</h4>
 <a href="../vr/PropellorTetrahedron.htm" target="_blank" title="modelo 3D" class="fotoA"><img src="../ar/9A.png" class="foto" alt="Tetraedro de hélice composto"></a>
  <br>O snubaedro é um composto de seis poliedros, com ângulos de rotação de 45&ordm;.
@@ -87,6 +86,7 @@ function urlHandler(value) {
  <br>O quiricosaedro é composto de cinco poliedros e pode ser considerado regular. Neste composto, temos os vértices dos cinco poliedros escolhidos formando um casco convexo com vértices comuns, ou com correspondência com as faces de um dodecaedro regular.
  <br>
 <hr>
+<p class="topop"><a href="#p1" class="topo">voltar ao topo</a></p>
 <h4>11. Tetraedro</h4>
 <a href="../vr/Tetrahedron.htm" target="_blank" title="modelo 3D" class="fotoA"><img src="../ar/11A.png" class="foto" alt="Tetraedro composto"></a>
  <br>O disnubaedro é um composto de doze poliedros, formando um poliedro uniforme. Este é um caso especial do pequeno snubaedro, com simetria dupla e ângulos de rotação de de 30&ordm; ou 45&ordm;.

@@ -260,9 +260,13 @@ A polyhedral compound is an arrangement of several interpenetrating polyhedra, a
  <br>The Escher compound can be adapted to the cube family using 5 polyhedra. The result of this composition is a solid that resembles the Escher solid. The central image of the 1948 engraving Stars popularized the Escher compound of octahedra.
  <br>
  <hr>
-<p class="topop"><a href="#p1" class="topo">back to top</a></p>
 <h4>45. Möbius Octakis Hexahedron</h4>
 <a href="vr/MobiusOctakisHexahedronE.htm" target="_blank" title="3D model" class="fotoA"><img src="ar/45A.png" class="foto" alt="Möbius Octakis Hexahedron compound"></a>
+ <br>The chiricosahedron is composed of five polyhedra and can be considered regular. In this compound, we have the vertices of the five chosen polyhedra forming a convex hull with common vertices, or with correspondence with the faces of a regular dodecahedron.
+ <br>
+<hr>
+<h4>46. Star hexahemioctacron</h4>
+<a href="vr/StarHexahemioctacron.htm" target="_blank" title="3D model" class="fotoA"><img src="ar/46A.png" class="foto" alt="Star hexahemioctacron compound"></a>
  <br>The chiricosahedron is composed of five polyhedra and can be considered regular. In this compound, we have the vertices of the five chosen polyhedra forming a convex hull with common vertices, or with correspondence with the faces of a regular dodecahedron.
  <br>
 <hr>

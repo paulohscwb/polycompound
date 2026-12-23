@@ -76,7 +76,6 @@ A polyhedral compound is an arrangement of several interpenetrating polyhedra, a
  <br>The small snubahedron is a compound of six polyhedra with rotational freedom. The examples in this work show rotations with angles of 30&ordm;.
  <br>
 <hr>
-<p class="topop"><a href="#p1" class="topo">back to top</a></p>
 <h4>9. Propellor Tetrahedron</h4>
 <a href="vr/PropellorTetrahedron.htm" target="_blank" title="3D model" class="fotoA"><img src="ar/9A.png" class="foto" alt="Propellor Tetrahedron compound"></a>
  <br>The snubahedron is a compound of six polyhedra, with rotation angles of 45&ordm;.
@@ -87,6 +86,7 @@ A polyhedral compound is an arrangement of several interpenetrating polyhedra, a
  <br>The chiricosahedron is composed of five polyhedra and can be considered regular. In this compound, we have the vertices of the five chosen polyhedra forming a convex hull with common vertices, or with correspondence with the faces of a regular dodecahedron.
  <br>
 <hr>
+<p class="topop"><a href="#p1" class="topo">back to top</a></p>
 <h4>11. Tetrahedron</h4>
 <a href="vr/Tetrahedron.htm" target="_blank" title="3D model" class="fotoA"><img src="ar/11A.png" class="foto" alt="Tetrahedron compound"></a>
  <br>The disnubahedron is a compound of twelve polyhedra, forming a uniform polyhedron. This is a special case of the small snubahedron, with double symmetry and rotation angles of 30&ordm; or 45&ordm;.

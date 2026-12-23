@@ -260,9 +260,13 @@ function urlHandler(value) {
  <br>O composto de Escher pode ser adaptado para a família de cubos utilizando-se 5 poliedros. O resultado desta composição é um sólido que lembra o sólido de Escher. A imagem central da gravura Stars de 1948 popularizou o composto de Escher de octaedros. 
  <br>
  <hr>
-<p class="topop"><a href="#p1" class="topo">voltar ao topo</a></p>
 <h4>45. Hexaedro Octakis de Möbius</h4>
 <a href="../vr/MobiusOctakisHexahedronE.htm" target="_blank" title="modelo 3D" class="fotoA"><img src="../ar/45A.png" class="foto" alt="Hexaedro Octakis de Möbius composto"></a>
+ <br>O quiricosaedro é composto de cinco poliedros e pode ser considerado regular. Neste composto, temos os vértices dos cinco poliedros escolhidos formando um casco convexo com vértices comuns, ou com correspondência com as faces de um dodecaedro regular.
+ <br>
+<hr>
+<h4>46. Hexahemioctacron estrelado</h4>
+<a href="../vr/StarHexahemioctacron.htm" target="_blank" title="modelo 3D" class="fotoA"><img src="../ar/46A.png" class="foto" alt="Hexahemioctacron Estrelado composto"></a>
  <br>O quiricosaedro é composto de cinco poliedros e pode ser considerado regular. Neste composto, temos os vértices dos cinco poliedros escolhidos formando um casco convexo com vértices comuns, ou com correspondência com as faces de um dodecaedro regular.
  <br>
 <hr>
